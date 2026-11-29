@@ -1,2 +1,4 @@
-# trabajo-de-funcamentos
-trabajo
+# Trabajo-de-fundamentos
+![Informática ambiental]()
+
+![Seguridad en el trabajo]()
