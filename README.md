@@ -1,4 +1,4 @@
 # Trabajo-de-fundamentos
-![Informática ambiental]()
+[Informática ambiental](readme_inform_tica_ambiental.md)
 
-![Seguridad en el trabajo]()
+[Seguridad en el trabajo]()
